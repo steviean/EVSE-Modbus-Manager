@@ -24,7 +24,7 @@ Ein schlankes, natives Windows-Tool (C# / .NET WinForms) zum Auslesen und Konfig
 ## 🚀 Schnellstart & Nutzung
 
 1. **Herunterladen:** Lade die aktuelle `EvseManager.exe` (oder das `.zip`-Archiv) unter **[Releases](../../releases)** herunter.
-2. **Anschließen:** Verbinde deinen USB-RS485-Adapter mit der EVSE (**A auf A**, **B auf B**) und stelle sicher, dass die EVSE mit 230 V versorgt wird. *(Falls die EVSE in einer openWB verbaut ist, den `openwb2`-Dienst vorher stoppen oder den Bus trennen, damit es keine Bus-Kollisionen gibt.)*
+2. **Anschließen:** Verbinde deinen USB-RS485-Adapter mit der EVSE (**A auf A**, **B auf B**) und stelle sicher, dass die EVSE mit 230 V versorgt wird. *(Falls die EVSE in einer openWB verbaut ist, einfach den bereits in der openWB verbauten USB-RS485-Adapter am Raspberry abstecken und über eine USB-Verlängerung am PC anschließen)*
 3. **Starten:** Starte `EvseManager.exe` per Doppelklick.
    * *Hinweis:* Falls auf dem PC noch keine passende **.NET Desktop Runtime** installiert ist, öffnet Windows automatisch einen Dialog zum Nachinstallieren.
 4. **Auslesen & Ändern:** Wähle deinen **COM-Port** und die **Slave-ID** (Standard: `1`), klicke auf **„Jetzt auslesen“**, passe bei Bedarf einen Wert an und klicke auf **„Speichern“**.
