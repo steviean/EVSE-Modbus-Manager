@@ -2,6 +2,9 @@
 
 Ein schlankes, natives Windows-Tool (C# / .NET WinForms) zum Auslesen und Konfigurieren von **EVSE-DIN / EVSE-WB** Ladecontrollern über Modbus RTU – entwickelt als moderne Windows-10/11-Alternative zur veralteten `EVSE_Control.exe` sowie für Nutzer von **openWB 2.x** (wo das frühere `evseconfig.php` nicht mehr existiert).
 
+<img width="966" height="653" alt="grafik" src="https://github.com/user-attachments/assets/6b90177d-aeba-44a8-9723-62ae4d2882a3" />
+
+
 ## ✨ Funktionen
 
 * **Live-Status & Steuerung (Register 1000–1007):**
